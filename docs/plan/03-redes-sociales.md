@@ -177,7 +177,7 @@ teléfono sea una línea:
 ## 6. Qué falta
 
 - [x] Número, Instagram, zona.
-- [x] Imagen 1200×630 para la previsualización (`assets/marca/og.png`).
+- [x] Imagen 1200×630 para la previsualización (`assets/marca/og.jpg`, en oscuro desde la v3).
 - [x] Dirección publicada: `https://ubuntu-estudio.pages.dev` (Cloudflare Pages,
       rama `main`). Está en `og:url`, en la imagen de la vista previa y al final
       de los mensajes de WhatsApp.
