@@ -38,7 +38,7 @@ assets/
 ├── marca/
 │   ├── logo.webp
 │   ├── isotipo.png     <- el dibujo solo, con fondo transparente
-│   └── og.png          <- imagen 1200×630 para compartir (Plan 3 §4)
+│   └── og.jpg          <- imagen 1200×630 para compartir (Plan 3 §4)
 ├── fuentes/            <- woff2 de Cormorant Garamond e Inter
 ├── productos/          <- copia local de las fotos, para maquetar y de fallback
 └── catalogo.json       <- la lista de productos mientras no esté Drive
